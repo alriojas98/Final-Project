@@ -33,6 +33,9 @@ The simulation runs two experiments automatically:
 
 Both experiments use fixed random seeds so the task mix is reproducible.
 
+Each run also writes a text report for every experiment under `task_dispatcher/results/`.
+The files are named `balance.txt` and `cpu.txt`, so you can compare runs without copying console output.
+
 ## Design summary
 
 ### Components
